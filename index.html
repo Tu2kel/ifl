@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      Imperio Federal Logistics | SDVOSB Federal Contract Services | DLA · DIBBS
-      · SLED
+      Imperio Federal Logistics | Veteran-Owned Supplier · Corporate · State &amp;
+      Local · Federal
     </title>
     <meta
       name="description"
-      content="SDVOSB federal contract services — DLA/DIBBS solicitations, supplier sourcing, and set-aside awards. Veteran-owned, CAGE 152U4, VetHUB registered. Serving federal agencies, SLED, and ESBD markets from Killeen, TX."
+      content="Veteran-owned supplier of MRO, janitorial, safety and facility supplies for corporate supply chains, Texas state and local agencies, and federal buyers. Texas VetHUB, CMBL, SDVOSB. CAGE 152U4. Killeen, TX."
     />
     <meta name="robots" content="index, follow" />
 
@@ -17,7 +17,7 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": ["GovernmentService", "LocalBusiness"],
+        "@type": ["LocalBusiness"],
         "@id": "https://ifedlog.com/#organization",
         "name": "Imperio Federal Logistics",
         "legalName": "The House of Kel LLC",
@@ -25,7 +25,7 @@
         "url": "https://ifedlog.com",
         "logo": "https://ifedlog.com/ifl_banner.png",
         "image": "https://ifedlog.com/ifl_banner.png",
-        "description": "SDVOSB federal contract services — DLA/DIBBS solicitations, supplier sourcing, set-aside awards, and government supply chain execution. Veteran-owned small business. CAGE 152U4. Killeen, Texas.",
+        "description": "Veteran-owned supplier of MRO, janitorial, safety and facility supplies for corporate, Texas state and local, and federal buyers. CAGE 152U4.",
         "telephone": "+1-254-226-5216",
         "email": "anthony@ifedlog.com",
         "address": {
@@ -37,7 +37,9 @@
         "areaServed": "US",
         "identifier": [
           { "@type": "PropertyValue", "name": "CAGE", "value": "152U4" },
-          { "@type": "PropertyValue", "name": "SDVOSB", "value": "Certified" }
+          { "@type": "PropertyValue", "name": "UEI", "value": "YCTTJHXH69A6" },
+          { "@type": "PropertyValue", "name": "SDVOSB", "value": "Certified" },
+          { "@type": "PropertyValue", "name": "Texas VetHUB", "value": "Certified" }
         ],
         "founder": {
           "@type": "Person",
@@ -50,12 +52,16 @@
           "name": "The House of Kel LLC",
           "url": "https://thehouseofkel.com",
           "sameAs": [
-            "https://imperiovita.co",
             "https://thehouseofkel.com",
             "https://www.linkedin.com/in/anthony-k-kelley-sr/"
           ]
         },
         "serviceType": [
+          "MRO Supply",
+          "Janitorial and Facility Supplies",
+          "Safety Supplies",
+          "Veteran-Owned Supplier Diversity",
+          "Texas State and Local Government Supply",
           "Federal Supply Contracting",
           "DLA DIBBS Solicitations",
           "Government Procurement",
@@ -63,7 +69,6 @@
           "Federal Contract Services"
         ],
         "sameAs": [
-          "https://imperiovita.co",
           "https://thehouseofkel.com",
           "https://www.linkedin.com/in/anthony-k-kelley-sr/"
         ]
@@ -1786,13 +1791,134 @@
           font-size: 0.95rem;
         }
       }
+
+      /* MARKETS / CORPORATE */
+      .lane-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 4px;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      .lane-card {
+        padding: 44px 32px;
+        position: relative;
+        transition: transform 0.4s, box-shadow 0.4s;
+      }
+      .lane-card:hover { transform: translateY(-4px); }
+      .lane-title {
+        font-family: "Cinzel", serif;
+        font-weight: 900;
+        font-size: 1.25rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin: 10px 0 14px;
+      }
+      .lane-body {
+        font-size: 1.12rem;
+        line-height: 1.7;
+        color: rgba(245, 240, 232, 0.82);
+        margin-bottom: 18px;
+      }
+      .lane-list { list-style: none; display: grid; gap: 9px; }
+      .lane-list li {
+        position: relative;
+        padding-left: 20px;
+        font-size: 1.05rem;
+        color: rgba(245, 240, 232, 0.9);
+      }
+      .lane-list li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.55em;
+        width: 7px;
+        height: 7px;
+        transform: rotate(45deg);
+        background: linear-gradient(135deg, #cf972d, #f9f295, #b8860b);
+      }
+      .supply-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 4px;
+        max-width: 1100px;
+        margin: 0 auto 44px;
+      }
+      .supply-item {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 22px 24px;
+        border: 1px solid rgba(201, 168, 76, 0.22);
+        background: linear-gradient(160deg, rgba(30, 27, 32, 0.9), rgba(11, 10, 12, 0.95));
+        font-size: 1.05rem;
+        color: rgba(245, 240, 232, 0.78);
+      }
+      .supply-item span {
+        font-family: "Cinzel", serif;
+        font-weight: 900;
+        font-size: 1.05rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 4px;
+        max-width: 1100px;
+        margin: 0 auto 44px;
+      }
+      .step { padding: 30px 24px; position: relative; }
+      .step-n {
+        font-family: "Cinzel", serif;
+        font-weight: 900;
+        font-size: 2.4rem;
+        line-height: 1;
+        display: block;
+        margin-bottom: 10px;
+      }
+      .step-t {
+        font-family: "Cinzel", serif;
+        font-weight: 700;
+        font-size: 0.95rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+        color: var(--bone);
+      }
+      .step p { font-size: 1.05rem; color: rgba(245, 240, 232, 0.75); line-height: 1.55; }
+      .onboard {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 32px 36px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      .onboard-body { font-size: 1.1rem; color: rgba(245, 240, 232, 0.8); max-width: 520px; margin-top: 8px; }
+      .onboard-acts { display: flex; gap: 14px; flex-wrap: wrap; }
+      .network-grid-2 { max-width: 760px; margin-left: auto; margin-right: auto; }
+      @media (max-width: 900px) {
+        .lane-grid { grid-template-columns: 1fr; }
+        .supply-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media (max-width: 520px) {
+        .supply-grid, .steps { grid-template-columns: 1fr; }
+        .lane-card, .onboard { padding: 30px 22px; }
+        .onboard-acts a { width: 100%; text-align: center; }
+      }
     </style>
   </head>
   <body>
     <nav id="nav">
       <div class="nav-brand metal-text-gold">Imperio Federal Logistics</div>
       <ul class="nav-links">
-        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="corporate.html">Corporate</a></li>
+        <li><a href="#capabilities">Federal</a></li>
         <li><a href="#who">Who We Are</a></li>
         <li><a href="#founder">Founder</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -1818,22 +1944,25 @@
             white-space: nowrap;
           "
         >
-          Imperio Federal Logistics — SDVOSB Federal Contract Services, DLA
-          DIBBS Supplier, Killeen TX
+          Imperio Federal Logistics — Veteran-Owned Supplier for Corporate,
+          State &amp; Local, and Federal Buyers, Killeen TX
         </h1>
         <img
           class="hero-logo"
           src="ifl_banner.png"
-          alt="Imperio Federal Logistics — SDVOSB federal contract services and DLA supply contractor, Killeen TX"
+          alt="Imperio Federal Logistics — veteran-owned supplier for corporate, state and federal buyers, Killeen TX"
         />
         <p class="hero-sub">
-          The government sales channel between American manufacturers and the
-          agencies that need their products — winning DLA solicitations through
-          speed, sourcing relationships, and set-aside access.
+          Veteran-owned supplier of MRO, janitorial, safety and facility
+          supplies — for corporate supply chains, Texas state and local
+          agencies, and federal buyers. One PO, sourced at the best price,
+          delivered.
         </p>
         <div class="hero-cta">
-          <a href="#contact" class="btn-primary">Get in Touch</a>
-          <a href="#who" class="btn-ghost">Who We Are</a>
+          <a href="corporate.html" class="btn-primary">For Corporate Buyers</a>
+          <a href="IFL-Capability-Statement.pdf" class="btn-ghost" download
+            >Capability Statement</a
+          >
         </div>
       </div>
       <div class="gold-streak"></div>
@@ -1843,30 +1972,111 @@
 
     <div class="flag-divider"></div>
 
-    <!-- STATS -->
+    <!-- STATS: corporate first, then state & local, then federal -->
     <div class="panel stat-bar reveal">
       <div class="stat">
-        <div class="stat-number metal-text-red">SDVOSB</div>
-        <div class="stat-label">Set-Aside Certified · Federal &amp; State</div>
+        <div class="stat-number metal-text-gold">Corporate</div>
+        <div class="stat-label">Veteran-Owned Supplier · Diversity Spend</div>
       </div>
       <div class="stat">
-        <div class="stat-number metal-text-gold">VetHUB</div>
-        <div class="stat-label">Texas Veteran-Owned Business Registry</div>
+        <div class="stat-number metal-text-red">VetHUB</div>
+        <div class="stat-label">Texas VetHUB · CMBL · State, Local &amp; SLED</div>
       </div>
       <div class="stat">
-        <div class="stat-number metal-text-blue">SLED</div>
-        <div class="stat-label">State, Local &amp; Education Markets</div>
+        <div class="stat-number metal-text-blue">SDVOSB</div>
+        <div class="stat-label">Federal Set-Aside Certified · SAM Active</div>
       </div>
       <div class="stat">
-        <div class="stat-number metal-text-gold">ESBD</div>
-        <div class="stat-label">TX Electronic State Business Daily</div>
+        <div class="stat-number metal-text-gold">152U4</div>
+        <div class="stat-label">CAGE · UEI YCTTJHXH69A6</div>
+      </div>
+    </div>
+
+    <!-- MARKETS: three lanes -->
+    <div class="section-full section-blue-bg" id="markets">
+      <div class="section-inner">
+        <p class="eyebrow metal-text-gold reveal">Who We Serve</p>
+        <h2 class="section-title reveal">
+          <span class="metal-text-gold">Three</span>
+          <span class="metal-text-silver">Markets,</span>
+          <span class="metal-text-red">One</span>
+          <span class="metal-text-blue">Supplier</span>
+        </h2>
+        <p class="section-body reveal">
+          The same products, sourcing and discipline for every buyer — whether
+          the PO comes from a plant, a Texas agency, or a federal contracting
+          office.
+        </p>
+        <div class="lane-grid reveal">
+          <div class="lane-card panel-gold sheen-gold accent-gold">
+            <div class="who-num">01 / Corporate</div>
+            <div class="lane-title metal-text-gold">Corporate Supply Chains</div>
+            <p class="lane-body">
+              Plants, distribution centers, hospitals and campuses buying MRO
+              and facility supplies — with veteran-owned spend that counts
+              toward their supplier diversity goals.
+            </p>
+            <ul class="lane-list">
+              <li>Veteran-owned · SDVOSB</li>
+              <li>PO and invoice that match, every time</li>
+              <li>W-9, insurance certificate and certifications on request</li>
+            </ul>
+          </div>
+          <div class="lane-card panel-red sheen-red accent-red">
+            <div class="who-num">02 / State · Local · SLED</div>
+            <div class="lane-title metal-text-red">Texas State &amp; Local</div>
+            <p class="lane-body">
+              Texas agencies, cities, counties, school districts and
+              universities — buying from a certified Texas VetHUB on the
+              Comptroller's vendor list.
+            </p>
+            <ul class="lane-list">
+              <li>Texas VetHUB certified</li>
+              <li>CMBL registered vendor</li>
+              <li>Quotes on agency POs and ESBD solicitations</li>
+            </ul>
+          </div>
+          <div class="lane-card panel-blue sheen-blue accent-blue">
+            <div class="who-num">03 / Federal</div>
+            <div class="lane-title metal-text-blue">Federal Agencies</div>
+            <p class="lane-body">
+              DLA and federal buyers — bidding through DIBBS and SDVOSB
+              set-asides with compliant, traceable sourcing.
+            </p>
+            <ul class="lane-list">
+              <li>SDVOSB · SAM active · CAGE 152U4</li>
+              <li>CMMC Level 2 (Self) · JCP certified</li>
+              <li>BAA / TAA compliance checked on every bid</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CORPORATE: its own page now -->
+    <div class="section-full section-red-bg corp-teaser">
+      <div class="section-inner">
+        <div class="onboard panel-gold reveal">
+          <div>
+            <p class="eyebrow metal-text-gold" style="text-align: left; margin-bottom: 10px">For Corporate Buyers</p>
+            <div class="lane-title metal-text-silver" style="margin: 0">Your veteran-owned MRO &amp; facility supplier</div>
+            <p class="onboard-body">
+              What we supply, how ordering works, and the documents to set us
+              up as a supplier — all on one page.
+            </p>
+          </div>
+          <div class="onboard-acts">
+            <a href="corporate.html" class="btn-primary">Corporate Supplier Page</a>
+            <a href="IFL-Capability-Statement.pdf" class="btn-ghost" download>Capability Statement</a>
+          </div>
+        </div>
       </div>
     </div>
 
     <!-- CAPABILITIES -->
     <div class="section-full section-red-bg" id="capabilities">
       <div class="section-inner">
-        <p class="eyebrow metal-text-red reveal">What We Do</p>
+        <p class="eyebrow metal-text-red reveal">Federal</p>
         <h2 class="section-title reveal">
           <span class="metal-text-silver"
             >Government Contract Services &amp;</span
@@ -1932,11 +2142,11 @@
           </div>
           <div class="cap-card panel sheen-blue accent-blue">
             <span class="cap-icon">🛡️</span>
-            <div class="cap-title metal-text-blue">CMMC Level 2 Compliant</div>
+            <div class="cap-title metal-text-blue">CMMC Level 2 (Self)</div>
             <p class="cap-body">
-              Cybersecurity posture maintained at CMMC Level 2 — security
-              controls implemented to handle CUI requirements across the defense
-              industrial base as mandated by DoD policy.
+              CMMC Level 2 self-assessment posted in SPRS, and JCP certified
+              for export-controlled technical data — security controls in place
+              to handle CUI across the defense industrial base.
             </p>
           </div>
         </div>
@@ -1954,27 +2164,28 @@
         </h2>
         <p class="section-body reveal">
           Imperio Federal Logistics is the active federal supply DBA of The
-          House of Kel LLC — a Texas-based, veteran-owned contractor
-          purpose-built for the DLA and state procurement lanes.
+          House of Kel LLC — a Texas-based, veteran-owned supplier serving
+          corporate supply chains, Texas state and local agencies, and
+          federal buyers.
         </p>
         <div class="who-grid reveal">
           <div class="who-tile panel-red sheen-red accent-red">
             <div class="who-num">01 / Origin</div>
             <div class="who-title metal-text-red">Veteran-Founded</div>
             <p class="who-body">
-              Founded by a 21-year U.S. Army veteran with a logistics and supply
-              command background. Imperio applies that same operational
+              Founded by a 21-year retired U.S. Army / Navy veteran with a
+              logistics and supply command background. Imperio applies that same operational
               discipline to the federal supply lane — clear processes, fast
               execution, no excuses.
             </p>
           </div>
           <div class="who-tile panel-gold sheen-gold accent-gold">
             <div class="who-num">02 / Posture</div>
-            <div class="who-title metal-text-gold">Built for Federal</div>
+            <div class="who-title metal-text-gold">Certified for Every Lane</div>
             <p class="who-body">
-              SDVOSB and VetHUB-certified. CAGE 152U4. Active on DLA DIBBS,
-              Texas ESBD, and SLED opportunities. CMMC Level 2 compliant to
-              handle CUI workflows as defense procurement modernizes.
+              SDVOSB, Texas VetHUB and CMBL. CAGE 152U4. Corporate
+              supplier diversity programs, Texas agencies and SLED, and DLA
+              DIBBS. CMMC Level 2 (Self) and JCP certified.
             </p>
           </div>
           <div class="who-tile panel-blue sheen-blue accent-blue">
@@ -2012,7 +2223,7 @@
             <p class="who-body">
               Headquartered in Killeen, Texas — adjacent to Fort Cavazos and the
               Central Texas defense corridor, with national reach to any
-              government destination in the continental U.S.
+              corporate site or government destination in the continental U.S.
             </p>
           </div>
         </div>
@@ -2020,34 +2231,48 @@
         <!-- NAICS -->
         <div class="naics-block panel-gold reveal">
           <div class="naics-title metal-text-gold">
-            NAICS Codes · Active Procurement Lanes
+            NAICS Codes · Primary 423840
           </div>
           <div class="naics-grid">
             <div class="naics-item">
-              <span class="naics-code metal-text-red">332999</span>
-              <span class="naics-desc"
-                >All Other Miscellaneous Fabricated Metal Product
-                Manufacturing</span
-              >
+              <span class="naics-code metal-text-gold">423840</span>
+              <span class="naics-desc">Industrial Supplies Merchant Wholesalers · MRO, bearings, abrasives, safety &amp; general-line industrial supplies</span>
             </div>
             <div class="naics-item">
-              <span class="naics-code metal-text-gold">339999</span>
-              <span class="naics-desc"
-                >All Other Miscellaneous Manufacturing</span
-              >
+              <span class="naics-code metal-text-red">423850</span>
+              <span class="naics-desc">Service Establishment Equipment &amp; Supplies Merchant Wholesalers · janitorial equipment &amp; supplies</span>
             </div>
             <div class="naics-item">
-              <span class="naics-code metal-text-blue">423840</span>
-              <span class="naics-desc"
-                >Industrial &amp; Personal Service Paper Merchant
-                Wholesalers</span
-              >
+              <span class="naics-code metal-text-blue">424130</span>
+              <span class="naics-desc">Industrial &amp; Personal Service Paper Merchant Wholesalers · paper towels, tissue, can liners</span>
             </div>
             <div class="naics-item">
-              <span class="naics-code metal-text-silver">541614</span>
-              <span class="naics-desc"
-                >Process, Physical Distribution &amp; Logistics Consulting</span
-              >
+              <span class="naics-code metal-text-gold">423720</span>
+              <span class="naics-desc">Plumbing &amp; Heating Equipment and Supplies Merchant Wholesalers · plumbing &amp; HVAC parts</span>
+            </div>
+            <div class="naics-item">
+              <span class="naics-code metal-text-silver">424690</span>
+              <span class="naics-desc">Other Chemical &amp; Allied Products Merchant Wholesalers · janitorial chemicals &amp; sanitizer</span>
+            </div>
+            <div class="naics-item">
+              <span class="naics-code metal-text-red">423610</span>
+              <span class="naics-desc">Electrical Apparatus, Wiring Supplies &amp; Related Equipment Merchant Wholesalers · electrical &amp; lighting</span>
+            </div>
+            <div class="naics-item">
+              <span class="naics-code metal-text-silver">423710</span>
+              <span class="naics-desc">Hardware Merchant Wholesalers · fasteners &amp; hand tools</span>
+            </div>
+            <div class="naics-item">
+              <span class="naics-code metal-text-red">332722</span>
+              <span class="naics-desc">Bolt, Nut, Screw, Rivet &amp; Washer Manufacturing · federal (DLA) lane</span>
+            </div>
+            <div class="naics-item">
+              <span class="naics-code metal-text-gold">332999</span>
+              <span class="naics-desc">All Other Miscellaneous Fabricated Metal Product Manufacturing · federal (DLA) lane</span>
+            </div>
+            <div class="naics-item">
+              <span class="naics-code metal-text-blue">339999</span>
+              <span class="naics-desc">All Other Miscellaneous Manufacturing · federal (DLA) lane</span>
             </div>
           </div>
         </div>
@@ -2070,8 +2295,9 @@
         <div class="founder-content">
           <div class="founder-label">Founder</div>
           <blockquote class="founder-quote">
-            After 21 years in the Army, I know what accountability looks like.
-            We source and fulfill Government supply requirements through
+            After 21 years in the Army and Navy, I know what accountability
+            looks like. We source and fulfill supply requirements for
+            corporations, Texas agencies and the Government through
             established distributor and manufacturer relationships — managed
             with the same discipline and mission focus I brought to every
             assignment. CAGE 152U4. SDVOSB | VetHUB. Built for the mission.
@@ -2079,8 +2305,8 @@
           <h3 class="founder-name metal-text-gold">Anthony K. Kelley</h3>
           <p class="founder-title">Founder &amp; CEO, The House of Kel LLC</p>
           <p class="founder-credentials">
-            21-year Army veteran. IT systems, logistics, and Government
-            contracting background. CAGE 152U4 &nbsp;|&nbsp; VetHUB
+            21-year retired U.S. Army / Navy veteran. IT systems, logistics,
+            and Government contracting background. CAGE 152U4 &nbsp;|&nbsp; VetHUB
             &nbsp;|&nbsp; SDVOSB.
           </p>
         </div>
@@ -2091,7 +2317,7 @@
           <span class="founder-corner founder-corner-br"></span>
           <img
             src="Trial_Mil_suit.png"
-            alt="Anthony K. Kelley Sr. in U.S. Army dress uniform — 21-year veteran, service-disabled, SDVOSB founder"
+            alt="Anthony K. Kelley Sr. in U.S. Army dress uniform — 21-year retired U.S. Army / Navy veteran, SDVOSB founder"
           />
         </div>
       </div>
@@ -2107,25 +2333,7 @@
           <span class="metal-text-silver">The House of Kel</span>
           <span class="metal-text-gold"> Portfolio</span>
         </h2>
-        <div class="network-grid reveal">
-          <a
-            href="https://imperiovita.co"
-            target="_blank"
-            rel="noopener"
-            class="net-tile panel sheen-gold accent-gold"
-          >
-            <span class="net-label metal-text-gold">Imperio Talent</span>
-            <span class="net-desc">Recruiting &amp; Contracting</span>
-          </a>
-          <a
-            href="https://imperiovita.co/contractor"
-            target="_blank"
-            rel="noopener"
-            class="net-tile panel sheen-red accent-red"
-          >
-            <span class="net-label metal-text-red">Contract Services</span>
-            <span class="net-desc">Procurement · Supplies · Personnel</span>
-          </a>
+        <div class="network-grid network-grid-2 reveal">
           <a
             href="https://thehouseofkel.com"
             target="_blank"
@@ -2162,9 +2370,10 @@
           <span class="metal-text-blue">Imperio</span>
         </h2>
         <p class="section-body reveal">
-          Manufacturers and distributors: connect with a federal sales channel
-          that moves fast and closes awards. Agencies and primes: Imperio is a
-          verified SDVOSB with active DLA relationships.
+          Corporate buyers and supplier diversity teams: add a veteran-owned
+          MRO and facility supplier. Texas agencies: a certified VetHUB on the
+          CMBL. Federal buyers and primes: a verified SDVOSB with active DLA
+          relationships.
         </p>
         <div
           class="hero-cta reveal"
@@ -2228,22 +2437,21 @@
             </div>
           </div>
           <div class="footer-badges">
-            <span class="fb fb-red">SDVOSB</span>
+            <span class="fb fb-gold">Veteran-Owned</span>
+            <span class="fb fb-red">Texas VetHUB</span>
+            <span class="fb fb-red">CMBL</span>
+            <span class="fb fb-blue">SDVOSB</span>
             <span class="fb fb-gold">CAGE 152U4</span>
-            <span class="fb fb-blue">DLA Supplier</span>
-            <span class="fb fb-gold">VetHUB</span>
-            <span class="fb fb-blue">SLED</span>
-            <span class="fb fb-red">ESBD</span>
-            <span class="fb fb-gold">SAM.gov Active</span>
-            <span class="fb fb-red">TX Vet Commission</span>
-            <span class="fb fb-blue">CMMC L2 Compliant</span>
+            <span class="fb fb-blue">SAM.gov Active</span>
+            <span class="fb fb-blue">CMMC L2 (Self)</span>
+            <span class="fb fb-gold">JCP Certified</span>
           </div>
         </div>
         <div class="footer-divider"></div>
         <div class="footer-bottom">
           <div class="footer-meta">
-            EIN <strong>39-3051520</strong> &nbsp;·&nbsp; CAGE
-            <strong>152U4</strong> &nbsp;·&nbsp; UEI on File
+            CAGE <strong>152U4</strong> &nbsp;·&nbsp; UEI
+            <strong>YCTTJHXH69A6</strong>
           </div>
           <div class="footer-legal">
             © 2026 The House of Kel LLC. All rights reserved.
@@ -2265,14 +2473,17 @@
     >
       Imperio Federal Logistics is a DBA of The House of Kel LLC, a Texas-based
       Service-Disabled Veteran-Owned Small Business (SDVOSB) headquartered in
-      Killeen, TX. CAGE Code 152U4. SAM.gov registered and active. VetHUB
-      registered with the Texas Veterans Commission. Federal contract services
+      Killeen, TX. Veteran-owned supplier of MRO, janitorial, safety, electrical,
+      plumbing and facility supplies for corporate supply chains and supplier
+      diversity programs, Texas state and local agencies, and federal buyers.
+      CAGE Code 152U4. UEI YCTTJHXH69A6. SAM.gov registered and active. Texas VetHUB
+      certified by the Texas Comptroller. CMBL registered. Federal contract services
       including DLA DIBBS solicitations, government supply procurement, SDVOSB
-      set-aside contracting, and supplier sourcing. NAICS codes: 332999, 339999,
-      423840, 541614. Serving federal agencies, State Local and Education (SLED)
+      set-aside contracting, and supplier sourcing. NAICS codes: 423840 (primary),
+      423850, 424130, 424690, 423610, 423710, 423720, 332722, 332999, 339999. Serving federal agencies, State Local and Education (SLED)
       markets, and the Texas Electronic State Business Daily (ESBD). Related
-      entities: imperiovita.co, thehouseofkel.com, Imperio Talent Solutions.
-      Founded by Anthony K. Kelley Sr., 21-year U.S. Army veteran. Contact:
+      entities: thehouseofkel.com, Imperio Talent Solutions. Founded by Anthony
+      K. Kelley Sr., 21-year retired U.S. Army / Navy veteran. Contact:
       anthony@ifedlog.com, (254) 226-5216, www.ifedlog.com.
     </div>
 
