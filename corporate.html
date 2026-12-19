@@ -67,13 +67,13 @@
       .metal-text-gold {
         background: linear-gradient(
           110deg,
-          #8a5e1a 0%,
+          #b07a24 0%,
           #cf972d 18%,
           #f9f295 38%,
           #ffffff 48%,
           #f9f295 58%,
           #cf972d 78%,
-          #8a5e1a 100%
+          #b07a24 100%
         );
         background-size: 250% 100%;
         background-position: 0% 50%;
@@ -87,13 +87,13 @@
       .metal-text-red {
         background: linear-gradient(
           110deg,
-          #6a0703 0%,
+          #b01a10 0%,
           #b21208 16%,
           #e8170a 36%,
           #ff8877 48%,
           #e8170a 60%,
           #b21208 80%,
-          #6a0703 100%
+          #b01a10 100%
         );
         background-size: 250% 100%;
         background-position: 0% 50%;
@@ -107,13 +107,13 @@
       .metal-text-blue {
         background: linear-gradient(
           110deg,
-          #07173f 0%,
+          #2457c4 0%,
           #1a50d0 18%,
           #3d7be8 36%,
           #c9dcff 48%,
           #3d7be8 60%,
           #1a50d0 80%,
-          #07173f 100%
+          #2457c4 100%
         );
         background-size: 250% 100%;
         background-position: 0% 50%;
@@ -1858,7 +1858,8 @@
       /* corporate page */
       .corp-hero { min-height: 0; padding: 150px 48px 80px; }
       .corp-hero .hero-content { width: 100%; max-width: 900px; box-sizing: border-box; }
-      .corp-hero .hero-logo { max-width: min(420px, 100%); height: auto; }
+      .corp-hero .hero-logo { max-width: min(420px, 100%); height: auto; display: block; margin: 0 auto; }
+      @media (max-width: 600px) { .corp-hero .hero-logo { max-width: min(300px, 86%); } }
       .corp-h1 {
         font-family: "Cinzel", serif;
         font-weight: 900;
@@ -1871,12 +1872,62 @@
       }
       .cred-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 1100px; margin: 0 auto; }
       @media (max-width: 768px) { .corp-hero { padding: 110px 20px 56px; } }
+    
+      /* PHONE MENU (Galaxy Z Fold cover + inner, upright and sideways) */
+      .nav-toggle {
+        display: none;
+        width: 46px; height: 46px;
+        margin: -8px -10px -8px 12px;
+        background: none; border: 0; padding: 11px; cursor: pointer;
+        flex-direction: column; justify-content: space-between;
+      }
+      .nav-toggle span {
+        display: block; height: 2px; border-radius: 2px;
+        background: linear-gradient(90deg, #cf972d, #f9f295, #cf972d);
+        transition: transform .3s, opacity .3s;
+      }
+      .nav-toggle:focus-visible { outline: 2px solid #f9f295; outline-offset: 2px; }
+      nav.nav-open .nav-toggle span:nth-child(1) { transform: translateY(11px) rotate(45deg); }
+      nav.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+      nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-11px) rotate(-45deg); }
+      @media (max-width: 768px) {
+        nav { padding: 14px 20px; flex-wrap: wrap; }
+        .nav-toggle { display: flex; }
+        nav .nav-links {
+          display: none;
+          flex-basis: 100%;
+          flex-direction: column;
+          gap: 0;
+          margin: 12px 0 0;
+          padding: 6px 0;
+          border-top: 1px solid rgba(201, 168, 76, .25);
+        }
+        nav.nav-open { background: rgba(0, 0, 0, .96); backdrop-filter: blur(10px); }
+        nav.nav-open .nav-links { display: flex; }
+        nav .nav-links a {
+          display: flex; align-items: center;
+          min-height: 48px; padding: 0 4px;
+          font-size: .78rem;
+          border-bottom: 1px solid rgba(255, 255, 255, .06);
+        }
+      }
+      .nav-toggle { margin-left: auto; }
+      @media (max-width: 420px) {
+        .nav-brand { font-size: .66rem; letter-spacing: .15em; white-space: nowrap; }
+      }
+      /* phone turned sideways: very short screen, give the hero room under the bar */
+      @media (max-height: 520px) and (orientation: landscape) {
+        .hero { min-height: auto; padding: 88px 0 56px; }
+        .hero-logo { max-width: min(560px, 72vw); }
+        nav.nav-open .nav-links { max-height: calc(100vh - 80px); overflow-y: auto; }
+      }
     </style>
   </head>
   <body>
     <nav id="nav">
       <a href="index.html" class="nav-brand metal-text-gold" style="text-decoration: none">Imperio Federal Logistics</a>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
         <li><a href="#supply">What We Supply</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="index.html">Government Buyers</a></li>
@@ -1888,7 +1939,10 @@
       <div class="beam-left"></div>
       <div class="beam-right"></div>
       <div class="hero-content">
-        <img class="hero-logo" src="ifl_banner.png" alt="Imperio Federal Logistics, a division of The House of Kel LLC" />
+        <picture>
+          <source media="(max-width: 600px)" srcset="ifl_crest.png" />
+          <img class="hero-logo" src="ifl_banner.png" alt="Imperio Federal Logistics, a division of The House of Kel LLC" />
+        </picture>
         <h1 class="corp-h1">
           <span class="metal-text-silver">Corporate</span>
           <span class="metal-text-gold">Supplier</span>
@@ -2102,6 +2156,18 @@
         chevs.forEach((x) => x.classList.remove("lit-red", "lit-gold", "lit-blue"));
         c.classList.add("lit-" + c.dataset.color);
       }));
+    </script>
+  
+    <script>
+      (() => {
+        const nav = document.getElementById("nav");
+        const btn = nav && nav.querySelector(".nav-toggle");
+        if (!btn) return;
+        const set = (open) => { nav.classList.toggle("nav-open", open); btn.setAttribute("aria-expanded", open); };
+        btn.addEventListener("click", () => set(!nav.classList.contains("nav-open")));
+        nav.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => set(false)));
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape") set(false); });
+      })();
     </script>
   </body>
 </html>
