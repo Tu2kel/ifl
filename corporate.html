@@ -1921,6 +1921,9 @@
         .hero-logo { max-width: min(560px, 72vw); }
         nav.nav-open .nav-links { max-height: calc(100vh - 80px); overflow-y: auto; }
       }
+          /* top-bar name waits until the crest has scrolled away (no repeat on the first screen) */
+      .nav-brand { transition: opacity .5s ease, transform .5s ease; }
+      nav.brand-wait:not(.nav-open) .nav-brand { opacity: 0; transform: translateY(-4px); pointer-events: none; }
     </style>
   </head>
   <body>
@@ -2167,6 +2170,18 @@
         btn.addEventListener("click", () => set(!nav.classList.contains("nav-open")));
         nav.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => set(false)));
         document.addEventListener("keydown", (e) => { if (e.key === "Escape") set(false); });
+      })();
+    </script>
+  
+    <script>
+      (() => {
+        const nav = document.getElementById("nav");
+        const hero = document.querySelector(".hero");
+        if (!nav || !hero) return;
+        const update = () => nav.classList.toggle("brand-wait", hero.getBoundingClientRect().bottom > nav.offsetHeight + 10);
+        update();
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
       })();
     </script>
   </body>
